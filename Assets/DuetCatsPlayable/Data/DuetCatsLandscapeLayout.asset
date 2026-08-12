@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d62e1f350d04e9dba5a959bcb819553, type: 3}
+  m_Name: DuetCatsLandscapeLayout
+  m_EditorClassIdentifier: 
+  designSize: {x: 12.8, y: 7.2}
+  cameraPadding: 0
+  noteSpawnPadding: 0.25
+  stageOffset: {x: 0, y: 0, z: 0}
+  songSelectionOffset: {x: 0, y: 0, z: 0}
+  songSelectionScale: 1
+  tutorialOffset: {x: 0, y: 0, z: 0}
+  tutorialScale: 1
+  gameplayOffset: {x: 0, y: 0, z: 0}
+  gameplayScale: 1
+  anchorGameplayToBottom: 1
+  gameplayBottomPadding: 0.35
+  noteColumnX: {x: -4.4625, y: -1.4875, z: 1.4875, w: 4.4625}
+  fitNoteColumnsToPlatforms: 1
+  platformNotePositions: {x: 0.15, y: 0.85, z: 0.15, w: 0.85}

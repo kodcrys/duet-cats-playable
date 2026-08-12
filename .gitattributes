@@ -1,0 +1,42 @@
+# Normalize text files and use LF in the repository.
+* text=auto eol=lf
+
+# Unity YAML assets should remain text and diff-friendly.
+*.meta      text eol=lf
+*.unity     text eol=lf
+*.prefab    text eol=lf
+*.asset     text eol=lf
+*.mat       text eol=lf
+*.anim      text eol=lf
+*.controller text eol=lf
+*.overrideController text eol=lf
+*.playable  text eol=lf
+*.asmdef    text eol=lf
+*.asmref    text eol=lf
+*.shader    text eol=lf
+*.compute   text eol=lf
+*.cginc     text eol=lf
+
+# Treat common Unity assets as binary.
+*.fbx       binary
+*.blend     binary
+*.psd       binary
+*.tga       binary
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.bmp       binary
+*.tif       binary
+*.tiff      binary
+*.mp3       binary
+*.ogg       binary
+*.wav       binary
+*.mp4       binary
+*.mov       binary
+*.webm      binary
+*.ttf       binary
+*.otf       binary
+*.dll       binary
+*.so        binary
+*.bundle    binary
