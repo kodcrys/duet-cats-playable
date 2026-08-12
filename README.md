@@ -2,6 +2,10 @@
 
 A Unity playable-ad prototype inspired by a cat rhythm game. Drag each cat to catch the incoming notes, keep the duet going, and complete the song.
 
+## Playable review
+
+[Open the Luna review build](https://playground.lunalabs.io/preview/485353/669258/2af4ccc458009bf9576ca3285b466776a13831b1e3213eb2cc8156c6d35ab363)
+
 ## Highlights
 
 - Two-cat, two-lane rhythm gameplay with touch and mouse input.
